@@ -27,7 +27,7 @@
 
 
     </Window.Resources>
-    <StackPanel>
+    <StackPanel Width="200">
         <Button Content="Gomb1" Style="{StaticResource AltalanosGomb}"></Button>
         <Button Content="Gomb2" Style="{StaticResource AltalanosGomb}"></Button>
         <Button Content="Gomb3"></Button>
